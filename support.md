@@ -22,17 +22,35 @@ When reporting a problem, please include your device model, operating-system ver
 
 Pace and Plan reads your workouts from Apple Health. If runs or charts are missing, open **Settings › Health › Data Access & Devices › Pace and Plan** and make sure reading is turned on for workouts and heart rate. To enter a run yourself, open **Calendar › Add (+) › Log a Run**.
 
-### Threshold Pace and Zones
+### Tempo Pace and Zones
 
-Your threshold pace is estimated from your own recent runs, and your easy, marathon, threshold, and fast zones are built from it. It needs a few weeks of runs with heart rate to settle. If it drifts, Pace and Plan flags it.
+In **You**, tap **Tempo pace** to enter a pace and choose **Save Tempo Pace**. A recent sustained hard run can also give you an estimate. Review the pace before using it for your training charts.
+
+### Reviewing Intervals
+
+In version 3.0, open a planned interval run in Run Details and look for **Pace & repeats**. The app estimates efforts from changes in recorded pace. A distance and finish time alone aren’t enough. When there’s a comparable earlier session, you can see how your average pace and the gap between your fastest and slowest repeats changed.
 
 ### Importing a Plan
 
-On the Calendar tab, tap **···** › **Import Plan** and paste a written training plan; it becomes dated workouts you can edit. **+** › **Plan Four Weeks** builds a running block, and **+** › **Plan One Day** adds a single workout.
+Open **Calendar › Add (+) › Import Plan**. Describe, paste or attach your plan, then review the proposed dates and workouts before saving. You can also choose **Enter Run Plan Manually**. To adjust a saved workout with Apple Intelligence, open its details and choose **Edit in Chat**.
 
 ### Strength Workouts
 
-Start a template from the Strength tab, log your sets, and finish. The workout is saved to Apple Health so Apple Fitness and Training Load count it. While a workout is open, its current set and rest timer show on the Lock Screen.
+Start a template from Strength, log your sets and finish the workout. With your permission, Pace and Plan saves the workout to Apple Health. On iPhone, the current set and rest timer appear on the Lock Screen.
+
+### Counting Reps with the Camera
+
+In version 3.0, start a lift and find an exercise with reps and an unfinished set. Tap **Count Reps** beside **Add Set**. Keep just one person in view. Tap **Log Set** when you finish. If a weight is missing, **Fill Reps** enters the number so you can finish the set yourself.
+
+If tracking stops, check the count or choose **Count Again**. To correct a logged count, uncheck the set and edit the reps. You can always enter reps by hand. Timed exercises use the timer.
+
+### Range of Motion
+
+In version 3.0, open **You › Range of Motion › Choose Movements**. Pick a movement and side, tap **Continue to Camera**, then **Start**. Follow the spoken directions. Try to use the same camera position each time. Small differences can come from how the camera is placed.
+
+To redo one reading, choose **Retake a Movement** on the result. Repeat a movement to see comparable readings in **Trends**. History stays on the device where you measured it. To delete an assessment, swipe left on it in **You › Range of Motion** and confirm.
+
+Voice commands such as “skip this one” require iOS 27 or iPadOS 27 or later, supported speech recognition, Apple Intelligence and microphone access. You can use the onscreen controls without a microphone. If you declined camera or microphone access, open **Settings › Apps › Pace and Plan** to change it.
 
 ### Rest Alarms
 
@@ -40,15 +58,19 @@ Rest alarms sound when a rest ends, even on Silent or in a Focus. Turn them on i
 
 ### Apple Intelligence
 
-Turn on Apple Intelligence in **Settings › Apple Intelligence & Siri** on a supported device and allow its model to download. Weekly recaps run on your device. In the **You** tab you can enable Apple’s Private Cloud Compute separately for **Workout Imports** and **Insights and Chat**. With both options off, you can still plan workouts, log lifts and view training numbers.
+Turn on Apple Intelligence in **Settings › Apple Intelligence & Siri** on a supported device and allow its model to download. Weekly recaps run on your device. In the **You** tab, you can turn on Apple’s Private Cloud Compute separately for **Workout Imports**, **Add Shoe** and **Insights and Chat**. You can still plan workouts, log lifts and view training numbers with all three off.
+
+Starting in 2.7.0, turning on **Prefer Private Cloud Compute** under **Insights and Chat** lets chat use your saved training data to answer questions. To use it for training readouts and race comparisons too, turn on **Include automatic insights**. This switch starts off, even if you already use Private Cloud Compute for chat.
 
 ### iCloud
 
 With version 1.1.2 or later, sign in with the same Apple Account on each device to see your planned dates and targets, exercises, reusable templates, and schedules. Your completed workouts, health readings, and personal notes stay on the device where you saved them.
 
+Starting with version 1.2.0, upcoming races also sync. Open the updated app on the device where you saved the race to bring its plan into iCloud.
+
 ### On the Mac
 
-On the Mac, open **Calendar › Add (+) › Plan One Day** to plan a workout, or **Strength › New Template (+)** to build a strength routine. Apple Health import is available on iPhone and iPad.
+On the Mac, choose **Calendar › Add (+) › Plan in Chat** to plan a workout or open **Strength › Saved Templates › New Template** to build a routine. Apple Health import, camera rep counting and range of motion assessments are available on iPhone and iPad.
 
 ## Privacy
 
