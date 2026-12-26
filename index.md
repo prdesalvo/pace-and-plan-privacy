@@ -4,7 +4,7 @@ title: Privacy Policy
 
 # Privacy Policy for Pace and Plan
 
-_Last updated: November 18, 2026_
+_Last updated: December 26, 2026_
 
 Pace and Plan is built so that your training belongs to you. The developer does not collect, store, sell, or share any of your information, and cannot see your workouts, plans, or notes.
 
@@ -17,7 +17,7 @@ Pace and Plan has:
 - No analytics SDK
 - No advertising SDK
 - No third-party trackers
-- No third-party AI service
+- No third-party AI service for processing your training data
 
 We do not sell your personal information or use it for advertising.
 
@@ -36,6 +36,14 @@ With your permission, Pace and Plan writes to Apple Health the runs and strength
 
 Pace and Plan reads Apple Health on your device. It uses the readings to calculate your training statistics. The developer cannot access these readings. Private iCloud sync and optional Apple Intelligence processing are described below. You can change what Pace and Plan may read or write at any time in **Settings › Health › Data Access & Devices › Pace and Plan**.
 
+## Camera and Movement
+
+Starting in version 3.0, you can use the camera to count reps during a strength workout or measure your range of motion. Pace and Plan analyzes the live image on your device. It does not save or upload photos or video from these sessions. You can still log sets by hand without camera access.
+
+When you log a count, the reps become part of your workout. A saved range of motion assessment includes the date and time, movement, side where applicable, measurement method and angles. It can also link to an injury you selected. These assessments stay on that device. They do not sync through iCloud or appear in Training Chat’s searches. You can delete an assessment in **You › Range of Motion**. Deleting a linked injury leaves the readings in your history.
+
+On supported devices, you can describe the movements you want to check or use the microphone to give commands during an assessment. Speech transcription and interpretation of these requests run on your device, even if you use Private Cloud Compute for chat. Pace and Plan does not keep assessment audio or transcripts.
+
 ## Data Stored by Pace and Plan
 
 Depending on the features you use, Pace and Plan stores on your device:
@@ -51,18 +59,24 @@ Depending on the features you use, Pace and Plan stores on your device:
 
 Starting with version 1.1.2, Pace and Plan uses iCloud to sync your workout plans, exercise library, reusable strength templates and their schedules through your private iCloud account. This includes the names you give plans and templates, dates, and planned targets such as miles, reps and weights. Apple Health readings, completed workouts, notes, injuries, saved conversations and original text imported from workout notes stay on the device where you use them. You choose separately on each device whether to allow Apple Intelligence to use Private Cloud Compute. The developer cannot access your private iCloud records.
 
+Version 1.2.0 adds upcoming race names, dates, distances and target times to private planning sync. Recorded finishes and links to workouts stay on your device.
+
+Tempo pace sync shares your confirmed pace, when you saved it, and whether you entered it or accepted a workout or race-goal suggestion. The workout data used to calculate estimates stays on your device.
+
 Earlier TestFlight versions also synced workout history, notes and imported health readings to the tester’s private iCloud account.
 
 ## Apple Intelligence
 
 On supported devices, Pace and Plan uses Apple Intelligence to read workout notes, answer training questions and write summaries. Weekly recaps run on your device.
 
-The You tab offers two optional Private Cloud Compute settings on supported devices. Both start off and apply to the device where you enable them.
+The You tab offers optional Private Cloud Compute settings on supported devices. Each starts off and applies to the device where you enable it.
 
 - **Workout Imports** lets Pace and Plan send the text of a workout note to Apple’s Private Cloud Compute to interpret it.
-- **Insights and Chat** lets Pace and Plan send relevant saved workout summaries, recovery readings, plans, notes and conversation context to Apple’s Private Cloud Compute for training insights, race comparisons and chat. Opening an insight or a race comparison can generate a new answer when the underlying data changes.
+- **Add Shoe** lets Pace and Plan send messages, product details from links and photos you provide when adding a shoe.
+- **Insights and Chat** lets Pace and Plan send relevant saved workout summaries, recovery readings, plans, notes, text you submit when importing a plan and conversation context to answer questions or prepare a plan for review. Chat searches saved text for place names. It does not read GPS routes.
+- **Include automatic insights** also lets opening a training readout or race comparison use Private Cloud Compute when the underlying data changes. This switch starts off even if you previously enabled chat.
 
-Apple processes those requests without retaining their contents. You can turn off either setting in the You tab. [Apple’s Private Cloud Compute privacy information](https://support.apple.com/guide/iphone/iphe3f499e0e/ios)
+Apple processes those requests without retaining their contents. You can turn off these settings in the You tab. [Apple’s Private Cloud Compute privacy information](https://support.apple.com/guide/iphone/iphe3f499e0e/ios)
 
 ## Apple Services
 
@@ -79,7 +93,8 @@ Requests to these services are handled by Apple under [Apple's Privacy Policy](h
 Pace and Plan asks for access to device features only when you use the related feature:
 
 - **Apple Health:** Read and save workouts and health data, as described above.
-- **Microphone:** Record a workout note or training question when you choose dictation. Transcription runs on the device. The resulting text follows the processing choices above.
+- **Camera:** Count reps or measure range of motion when you choose a camera feature.
+- **Microphone:** Dictate a workout note or training question, or give commands during a range of motion assessment. Transcription runs on the device. Dictated notes and questions follow your processing choices above.
 - **Alarms:** Sound an alarm when a rest between sets ends, even on Silent or in a Focus. Off until you turn it on in Settings.
 - **Notifications:** Let you know when a rest between sets ends.
 
