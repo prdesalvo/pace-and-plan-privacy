@@ -60,7 +60,7 @@ Rest alarms sound when a rest ends, even on Silent or in a Focus. Turn them on i
 
 Turn on Apple Intelligence in **Settings › Apple Intelligence & Siri** on a supported device and allow its model to download. Weekly recaps run on your device. In the **You** tab, you can turn on Apple’s Private Cloud Compute separately for **Workout Imports**, **Add Shoe** and **Insights and Chat**. You can still plan workouts, log lifts and view training numbers with all three off.
 
-Starting in 2.7.0, turning on **Prefer Private Cloud Compute** under **Insights and Chat** lets chat use your saved training data to answer questions. To use it for training readouts and race comparisons too, turn on **Include automatic insights**. This switch starts off, even if you already use Private Cloud Compute for chat.
+Starting in 2.7.0, turning on **Prefer Private Cloud Compute** under **Insights and Chat** lets chat use your saved training data to answer questions. In versions 2.7.0 through 3.0.0, turn on **Include automatic insights** to use it for race comparisons too, and for training readouts before 3.0.0. This switch starts off, even if you already use Private Cloud Compute for chat. Later versions don’t have the switch and write race comparisons on your device.
 
 ### iCloud
 
