@@ -74,7 +74,7 @@ The You tab offers optional Private Cloud Compute settings on supported devices.
 - **Workout Imports** lets Pace and Plan send the text of a workout note to Apple’s Private Cloud Compute to interpret it.
 - **Add Shoe** lets Pace and Plan send messages, product details from links and photos you provide when adding a shoe.
 - **Insights and Chat** lets Pace and Plan send relevant saved workout summaries, recovery readings, plans, notes, text you submit when importing a plan and conversation context to answer questions or prepare a plan for review. Chat searches saved text for place names. It does not read GPS routes.
-- **Include automatic insights** also lets opening a training readout or race comparison use Private Cloud Compute when the underlying data changes. This switch starts off even if you previously enabled chat.
+- **Include automatic insights**, in versions 2.7.0 through 3.0.0, also lets opening a race comparison send its results and differences to Private Cloud Compute. Before 3.0.0 it covers training readouts too. This switch starts off even if you previously enabled chat. Later versions don’t have the switch and write race comparisons on your device.
 
 Apple processes those requests without retaining their contents. You can turn off these settings in the You tab. [Apple’s Private Cloud Compute privacy information](https://support.apple.com/guide/iphone/iphe3f499e0e/ios)
 
